@@ -90,6 +90,28 @@ public class SelectPainting extends Item {
             return InteractionResult.FAIL;
         }
 
+        // НОВАЯ ЛОГИКА: Проверка инвентаря в режиме выживания
+        if (player != null && !player.isCreative()) {
+            boolean hasPainting = false;
+
+            // Ищем обычную картину в инвентаре
+            for (int i = 0; i < player.getInventory().getContainerSize(); i++) {
+                ItemStack invStack = player.getInventory().getItem(i);
+                // Проверяем, что это обычная картина
+                if (invStack.is(net.minecraft.world.item.Items.PAINTING)) {
+                    invStack.shrink(1); // Забираем ровно одну штуку
+                    hasPainting = true;
+                    break; // Нашли и забрали, дальше не ищем
+                }
+            }
+
+            // Если картин не нашлось — не даём поставить
+            if (!hasPainting) {
+                return InteractionResult.FAIL;
+            }
+        }
+
+
         // 6. Все отлично, ставим картину в мир
         level.addFreshEntity(painting);
         painting.playPlacementSound();

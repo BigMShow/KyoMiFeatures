@@ -76,7 +76,7 @@ public class KyoMiFeatures {
     // Добавление предметов в креативный таб
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         // Добавление в редстоун вкладку
-        if(event.getTabKey() == CreativeModeTabs.REDSTONE_BLOCKS) {
+        if(event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
             event.accept(ModItems.SELECTPAINTING);
         }
     }
