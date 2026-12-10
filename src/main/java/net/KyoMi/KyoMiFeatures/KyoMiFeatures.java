@@ -4,6 +4,7 @@ import net.KyoMi.KyoMiFeatures.client.PaintingScreen;
 import net.KyoMi.KyoMiFeatures.item.ModItems;
 import net.KyoMi.KyoMiFeatures.menu.ModMenus;
 import net.KyoMi.KyoMiFeatures.network.SelectPaintingPayload;
+import net.KyoMi.KyoMiFeatures.particle.ModParticles;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
@@ -45,6 +46,8 @@ public class KyoMiFeatures {
         ModItems.register(modEventBus);
         // Регистрируем ГУИ
         ModMenus.MENU_TYPES.register(modEventBus);
+        // Регестрируем частицы
+        ModParticles.PARTICLE_TYPES.register(modEventBus);
 
         // Регистрируем компоненты данных
         ModDataComponents.DATA_COMPONENT_TYPES.register(modEventBus);
