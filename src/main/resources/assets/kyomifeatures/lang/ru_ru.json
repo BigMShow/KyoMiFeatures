@@ -1,4 +1,161 @@
 {
+  "creativetab.kyomifeatures.discs_items": "Лучшие диски",
+
+
+  "item.kyomifeatures.selectpainting": "Выбери меня",
+
+  "item.kyomifeatures.balladeno_1": "Пластинка",
+  "item.kyomifeatures.balladeno_1.desc": "Шопен - Баллада №1",
+  "jukebox_song.kyomifeatures.balladeno_1": "Шопен - Баллада №1",
+
+  "item.kyomifeatures.bochitherock": "Пластинка",
+  "item.kyomifeatures.bochitherock.desc": "Bochi the Rock",
+  "jukebox_song.kyomifeatures.bochitherock": "Bochi the Rock",
+
+  "item.kyomifeatures.burning": "Пластинка",
+  "item.kyomifeatures.burning.desc": "Пылающий",
+  "jukebox_song.kyomifeatures.burning": "Пылающий",
+
+  "item.kyomifeatures.dark_night_music_disc": "Пластинка",
+  "item.kyomifeatures.dark_night_music_disc.desc": "Тёмная ночь",
+  "jukebox_song.kyomifeatures.dark_night_music_disc": "Тёмная ночь",
+
+  "item.kyomifeatures.darkestland": "Пластинка",
+  "item.kyomifeatures.darkestland.desc": "Мрачнейшая земля",
+  "jukebox_song.kyomifeatures.darkestland": "Мрачнейшая земля",
+
+  "item.kyomifeatures.deathbed": "Пластинка",
+  "item.kyomifeatures.deathbed.desc": "Смертное ложе",
+  "jukebox_song.kyomifeatures.deathbed": "Смертное ложе",
+
+  "item.kyomifeatures.eldenring": "Пластинка",
+  "item.kyomifeatures.eldenring.desc": "Elden Ring",
+  "jukebox_song.kyomifeatures.eldenring": "Elden Ring",
+
+  "item.kyomifeatures.elfenlife": "Пластинка",
+  "item.kyomifeatures.elfenlife.desc": "Lilium (Elfen Lied)",
+  "jukebox_song.kyomifeatures.elfenlife": "Lilium (Elfen Lied)",
+
+  "item.kyomifeatures.fantasimpromptu": "Пластинка",
+  "item.kyomifeatures.fantasimpromptu.desc": "Фантазия-экспромт",
+  "jukebox_song.kyomifeatures.fantasimpromptu": "Фантазия-экспромт",
+
+  "item.kyomifeatures.fatal": "Пластинка",
+  "item.kyomifeatures.fatal.desc": "Роковой",
+  "jukebox_song.kyomifeatures.fatal": "Роковой",
+
+  "item.kyomifeatures.flymetothemoonclassic": "Пластинка",
+  "item.kyomifeatures.flymetothemoonclassic.desc": "Fly Me to the Moon (Классика)",
+  "jukebox_song.kyomifeatures.flymetothemoonclassic": "Fly Me to the Moon (Классика)",
+
+  "item.kyomifeatures.flymetothemoonmodern": "Пластинка",
+  "item.kyomifeatures.flymetothemoonmodern.desc": "Fly Me to the Moon (Современная)",
+  "jukebox_song.kyomifeatures.flymetothemoonmodern": "Fly Me to the Moon (Современная)",
+
+  "item.kyomifeatures.godfrey_first_elden_lord": "Пластинка",
+  "item.kyomifeatures.godfrey_first_elden_lord.desc": "Годфри, Первый повелитель Элдена",
+  "jukebox_song.kyomifeatures.godfrey_first_elden_lord": "Годфри, Первый повелитель Элдена",
+
+  "item.kyomifeatures.happy_symphony": "Пластинка",
+  "item.kyomifeatures.happy_symphony.desc": "Счастливая симфония",
+  "jukebox_song.kyomifeatures.happy_symphony": "Счастливая симфония",
+
+  "item.kyomifeatures.hogora_christmass": "Пластинка",
+  "item.kyomifeatures.hogora_christmass.desc": "Рождество Хогоры",
+  "jukebox_song.kyomifeatures.hogora_christmass": "Рождество Хогоры",
+
+  "item.kyomifeatures.i_really_want_to_stay_in_your_house": "Пластинка",
+  "item.kyomifeatures.i_really_want_to_stay_in_your_house.desc": "Я правда хочу остаться в твоём доме",
+  "jukebox_song.kyomifeatures.i_really_want_to_stay_in_your_house": "Я правда хочу остаться в твоём доме",
+
+  "item.kyomifeatures.insomnia": "Пластинка",
+  "item.kyomifeatures.insomnia.desc": "Бессонница",
+  "jukebox_song.kyomifeatures.insomnia": "Бессонница",
+
+  "item.kyomifeatures.kingdom": "Пластинка",
+  "item.kyomifeatures.kingdom.desc": "Королевство",
+  "jukebox_song.kyomifeatures.kingdom": "Королевство",
+
+  "item.kyomifeatures.lichdragon_fortissax": "Пластинка",
+  "item.kyomifeatures.lichdragon_fortissax.desc": "Дракон-лич Фортиссакс",
+  "jukebox_song.kyomifeatures.lichdragon_fortissax": "Дракон-лич Фортиссакс",
+
+  "item.kyomifeatures.liszt_liebestraum_no_3": "Пластинка",
+  "item.kyomifeatures.liszt_liebestraum_no_3.desc": "Лист - Мечты о любви №3",
+  "jukebox_song.kyomifeatures.liszt_liebestraum_no_3": "Лист - Мечты о любви №3",
+
+  "item.kyomifeatures.lobotomy_corporation_prepearing": "Пластинка",
+  "item.kyomifeatures.lobotomy_corporation_prepearing.desc": "Lobotomy Corporation",
+  "jukebox_song.kyomifeatures.lobotomy_corporation_prepearing": "Lobotomy Corporation",
+
+  "item.kyomifeatures.ludwig_van_beethoven_symphony_no_9_choral_finale_facundoig": "Пластинка",
+  "item.kyomifeatures.ludwig_van_beethoven_symphony_no_9_choral_finale_facundoig.desc": "Бетховен - Симфония №9",
+  "jukebox_song.kyomifeatures.ludwig_van_beethoven_symphony_no_9_choral_finale_facundoig": "Бетховен - Симфония №9",
+
+  "item.kyomifeatures.malenia_blade_of_miquella": "Пластинка",
+  "item.kyomifeatures.malenia_blade_of_miquella.desc": "Маления, Клинок Микеллы",
+  "jukebox_song.kyomifeatures.malenia_blade_of_miquella": "Маления, Клинок Микеллы",
+
+  "item.kyomifeatures.merrygoaround": "Пластинка",
+  "item.kyomifeatures.merrygoaround.desc": "Карусель",
+  "jukebox_song.kyomifeatures.merrygoaround": "Карусель",
+
+  "item.kyomifeatures.night_drive": "Пластинка",
+  "item.kyomifeatures.night_drive.desc": "Ночная поездка",
+  "jukebox_song.kyomifeatures.night_drive": "Ночная поездка",
+
+  "item.kyomifeatures.perfect_idol": "Пластинка",
+  "item.kyomifeatures.perfect_idol.desc": "Идеальный идол",
+  "jukebox_song.kyomifeatures.perfect_idol": "Идеальный идол",
+
+  "item.kyomifeatures.poisonblast": "Пластинка",
+  "item.kyomifeatures.poisonblast.desc": "Ядовитый взрыв",
+  "jukebox_song.kyomifeatures.poisonblast": "Ядовитый взрыв",
+
+  "item.kyomifeatures.provant": "Пластинка",
+  "item.kyomifeatures.provant.desc": "Провант",
+  "jukebox_song.kyomifeatures.provant": "Провант",
+
+  "item.kyomifeatures.radagon_of_the_golden_order": "Пластинка",
+  "item.kyomifeatures.radagon_of_the_golden_order.desc": "Радагон Золотого Ордена",
+  "jukebox_song.kyomifeatures.radagon_of_the_golden_order": "Радагон Золотого Ордена",
+
+  "item.kyomifeatures.red_crystal_castle": "Пластинка",
+  "item.kyomifeatures.red_crystal_castle.desc": "Замок красного кристалла",
+  "jukebox_song.kyomifeatures.red_crystal_castle": "Замок красного кристалла",
+
+  "item.kyomifeatures.silhouette": "Пластинка",
+  "item.kyomifeatures.silhouette.desc": "Силуэт",
+  "jukebox_song.kyomifeatures.silhouette": "Силуэт",
+
+  "item.kyomifeatures.soviet_hymn": "Пластинка",
+  "item.kyomifeatures.soviet_hymn.desc": "Гимн СССР",
+  "jukebox_song.kyomifeatures.soviet_hymn": "Гимн СССР",
+
+  "item.kyomifeatures.sparksof_madness": "Пластинка",
+  "item.kyomifeatures.sparksof_madness.desc": "Искры безумия",
+  "jukebox_song.kyomifeatures.sparksof_madness": "Искры безумия",
+
+  "item.kyomifeatures.spikeron": "Пластинка",
+  "item.kyomifeatures.spikeron.desc": "Спайкерон",
+  "jukebox_song.kyomifeatures.spikeron": "Спайкерон",
+
+  "item.kyomifeatures.staywithme": "Пластинка",
+  "item.kyomifeatures.staywithme.desc": "Останься со мной",
+  "jukebox_song.kyomifeatures.staywithme": "Останься со мной",
+
+  "item.kyomifeatures.twilight_voice": "Пластинка",
+  "item.kyomifeatures.twilight_voice.desc": "Сумеречный голос",
+  "jukebox_song.kyomifeatures.twilight_voice": "Сумеречный голос",
+
+  "item.kyomifeatures.vivaldi_winter": "Пластинка",
+  "item.kyomifeatures.vivaldi_winter.desc": "Вивальди - Зима",
+  "jukebox_song.kyomifeatures.vivaldi_winter": "Вивальди - Зима",
+
+  "item.kyomifeatures.wildfire": "Пластинка",
+  "item.kyomifeatures.wildfire.desc": "Дикий огонь",
+  "jukebox_song.kyomifeatures.wildfire": "Дикий огонь",
+
   "painting.kyomifeatures.aglaea.author": "HoYoVerse",
   "painting.kyomifeatures.aglaea.title": "Аглая",
   "painting.kyomifeatures.aheron.author": "Неизвестно",

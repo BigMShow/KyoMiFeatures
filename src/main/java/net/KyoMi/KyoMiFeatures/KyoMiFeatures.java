@@ -1,12 +1,12 @@
 package net.KyoMi.KyoMiFeatures;
 
-import net.KyoMi.KyoMiFeatures.client.PaintingScreen;
+import net.KyoMi.KyoMiFeatures.item.ModCreativeModTabs;
 import net.KyoMi.KyoMiFeatures.item.ModItems;
 import net.KyoMi.KyoMiFeatures.menu.ModMenus;
 import net.KyoMi.KyoMiFeatures.network.SelectPaintingPayload;
 import net.KyoMi.KyoMiFeatures.particle.ModParticles;
+import net.KyoMi.KyoMiFeatures.sound.ModSounds;
 import net.minecraft.world.item.CreativeModeTabs;
-import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.network.event.RegisterPayloadHandlersEvent;
 import net.neoforged.neoforge.network.registration.PayloadRegistrar;
 import org.slf4j.Logger;
@@ -42,12 +42,17 @@ public class KyoMiFeatures {
         // Do not add this line if there are no @SubscribeEvent-annotated functions in this class, like onServerStarting() below.
         NeoForge.EVENT_BUS.register(this);
 
+        // Регистрируем вкладки
+        ModCreativeModTabs.register(modEventBus);
         // Регистрируем предметы
         ModItems.register(modEventBus);
+        // Регестрируем звуки
+        ModSounds.register(modEventBus);
         // Регистрируем ГУИ
         ModMenus.MENU_TYPES.register(modEventBus);
         // Регестрируем частицы
         ModParticles.PARTICLE_TYPES.register(modEventBus);
+
 
         // Регистрируем компоненты данных
         ModDataComponents.DATA_COMPONENT_TYPES.register(modEventBus);
@@ -78,7 +83,6 @@ public class KyoMiFeatures {
 
     // Добавление предметов в креативный таб
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
-        // Добавление в редстоун вкладку
         if(event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
             event.accept(ModItems.SELECTPAINTING);
         }

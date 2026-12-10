@@ -11,7 +11,164 @@
   "kyomifeatures.configuration.magicNumberIntroduction": "Magic Number Text",
   "kyomifeatures.configuration.magicNumber": "Magic Number",
 
+  "creativetab.kyomifeatures.discs_items": "Best Discs",
+
+
   "item.kyomifeatures.selectpainting": "SelectMe",
+
+
+  "item.kyomifeatures.balladeno_1": "Music Disc",
+  "item.kyomifeatures.balladeno_1.desc": "Chopin - Ballade No. 1",
+  "jukebox_song.kyomifeatures.balladeno_1": "Chopin - Ballade No. 1",
+
+  "item.kyomifeatures.bochitherock": "Music Disc",
+  "item.kyomifeatures.bochitherock.desc": "Bochi the Rock",
+  "jukebox_song.kyomifeatures.bochitherock": "Bochi the Rock",
+
+  "item.kyomifeatures.burning": "Music Disc",
+  "item.kyomifeatures.burning.desc": "Burning",
+  "jukebox_song.kyomifeatures.burning": "Burning",
+
+  "item.kyomifeatures.dark_night_music_disc": "Music Disc",
+  "item.kyomifeatures.dark_night_music_disc.desc": "Dark Night",
+  "jukebox_song.kyomifeatures.dark_night_music_disc": "Dark Night",
+
+  "item.kyomifeatures.darkestland": "Music Disc",
+  "item.kyomifeatures.darkestland.desc": "Darkest Land",
+  "jukebox_song.kyomifeatures.darkestland": "Darkest Land",
+
+  "item.kyomifeatures.deathbed": "Music Disc",
+  "item.kyomifeatures.deathbed.desc": "Death Bed",
+  "jukebox_song.kyomifeatures.deathbed": "Death Bed",
+
+  "item.kyomifeatures.eldenring": "Music Disc",
+  "item.kyomifeatures.eldenring.desc": "Elden Ring Main Theme",
+  "jukebox_song.kyomifeatures.eldenring": "Elden Ring Main Theme",
+
+  "item.kyomifeatures.elfenlife": "Music Disc",
+  "item.kyomifeatures.elfenlife.desc": "Lilium (Elfen Lied)",
+  "jukebox_song.kyomifeatures.elfenlife": "Lilium (Elfen Lied)",
+
+  "item.kyomifeatures.fantasimpromptu": "Music Disc",
+  "item.kyomifeatures.fantasimpromptu.desc": "Fantaisie-Impromptu",
+  "jukebox_song.kyomifeatures.fantasimpromptu": "Fantaisie-Impromptu",
+
+  "item.kyomifeatures.fatal": "Music Disc",
+  "item.kyomifeatures.fatal.desc": "Fatal",
+  "jukebox_song.kyomifeatures.fatal": "Fatal",
+
+  "item.kyomifeatures.flymetothemoonclassic": "Music Disc",
+  "item.kyomifeatures.flymetothemoonclassic.desc": "Fly Me to the Moon (Classic)",
+  "jukebox_song.kyomifeatures.flymetothemoonclassic": "Fly Me to the Moon (Classic)",
+
+  "item.kyomifeatures.flymetothemoonmodern": "Music Disc",
+  "item.kyomifeatures.flymetothemoonmodern.desc": "Fly Me to the Moon (Modern)",
+  "jukebox_song.kyomifeatures.flymetothemoonmodern": "Fly Me to the Moon (Modern)",
+
+  "item.kyomifeatures.godfrey_first_elden_lord": "Music Disc",
+  "item.kyomifeatures.godfrey_first_elden_lord.desc": "Godfrey, First Elden Lord",
+  "jukebox_song.kyomifeatures.godfrey_first_elden_lord": "Godfrey, First Elden Lord",
+
+  "item.kyomifeatures.happy_symphony": "Music Disc",
+  "item.kyomifeatures.happy_symphony.desc": "Happy Symphony",
+  "jukebox_song.kyomifeatures.happy_symphony": "Happy Symphony",
+
+  "item.kyomifeatures.hogora_christmass": "Music Disc",
+  "item.kyomifeatures.hogora_christmass.desc": "Hogora Christmas",
+  "jukebox_song.kyomifeatures.hogora_christmass": "Hogora Christmas",
+
+  "item.kyomifeatures.i_really_want_to_stay_in_your_house": "Music Disc",
+  "item.kyomifeatures.i_really_want_to_stay_in_your_house.desc": "I Really Want to Stay at Your House",
+  "jukebox_song.kyomifeatures.i_really_want_to_stay_in_your_house": "I Really Want to Stay at Your House",
+
+  "item.kyomifeatures.insomnia": "Music Disc",
+  "item.kyomifeatures.insomnia.desc": "Insomnia",
+  "jukebox_song.kyomifeatures.insomnia": "Insomnia",
+
+  "item.kyomifeatures.kingdom": "Music Disc",
+  "item.kyomifeatures.kingdom.desc": "Kingdom",
+  "jukebox_song.kyomifeatures.kingdom": "Kingdom",
+
+  "item.kyomifeatures.lichdragon_fortissax": "Music Disc",
+  "item.kyomifeatures.lichdragon_fortissax.desc": "Lichdragon Fortissax",
+  "jukebox_song.kyomifeatures.lichdragon_fortissax": "Lichdragon Fortissax",
+
+  "item.kyomifeatures.liszt_liebestraum_no_3": "Music Disc",
+  "item.kyomifeatures.liszt_liebestraum_no_3.desc": "Liszt - Liebestraum No. 3",
+  "jukebox_song.kyomifeatures.liszt_liebestraum_no_3": "Liszt - Liebestraum No. 3",
+
+  "item.kyomifeatures.lobotomy_corporation_prepearing": "Music Disc",
+  "item.kyomifeatures.lobotomy_corporation_prepearing.desc": "Lobotomy Corporation",
+  "jukebox_song.kyomifeatures.lobotomy_corporation_prepearing": "Lobotomy Corporation",
+
+  "item.kyomifeatures.ludwig_van_beethoven_symphony_no_9_choral_finale_facundoig": "Music Disc",
+  "item.kyomifeatures.ludwig_van_beethoven_symphony_no_9_choral_finale_facundoig.desc": "Beethoven - Symphony No. 9",
+  "jukebox_song.kyomifeatures.ludwig_van_beethoven_symphony_no_9_choral_finale_facundoig": "Beethoven - Symphony No. 9",
+
+  "item.kyomifeatures.malenia_blade_of_miquella": "Music Disc",
+  "item.kyomifeatures.malenia_blade_of_miquella.desc": "Malenia, Blade of Miquella",
+  "jukebox_song.kyomifeatures.malenia_blade_of_miquella": "Malenia, Blade of Miquella",
+
+  "item.kyomifeatures.merrygoaround": "Music Disc",
+  "item.kyomifeatures.merrygoaround.desc": "Merry-Go-Round",
+  "jukebox_song.kyomifeatures.merrygoaround": "Merry-Go-Round",
+
+  "item.kyomifeatures.night_drive": "Music Disc",
+  "item.kyomifeatures.night_drive.desc": "Night Drive",
+  "jukebox_song.kyomifeatures.night_drive": "Night Drive",
+
+  "item.kyomifeatures.perfect_idol": "Music Disc",
+  "item.kyomifeatures.perfect_idol.desc": "Perfect Idol",
+  "jukebox_song.kyomifeatures.perfect_idol": "Perfect Idol",
+
+  "item.kyomifeatures.poisonblast": "Music Disc",
+  "item.kyomifeatures.poisonblast.desc": "Poison Blast",
+  "jukebox_song.kyomifeatures.poisonblast": "Poison Blast",
+
+  "item.kyomifeatures.provant": "Music Disc",
+  "item.kyomifeatures.provant.desc": "Provant",
+  "jukebox_song.kyomifeatures.provant": "Provant",
+
+  "item.kyomifeatures.radagon_of_the_golden_order": "Music Disc",
+  "item.kyomifeatures.radagon_of_the_golden_order.desc": "Radagon of the Golden Order",
+  "jukebox_song.kyomifeatures.radagon_of_the_golden_order": "Radagon of the Golden Order",
+
+  "item.kyomifeatures.red_crystal_castle": "Music Disc",
+  "item.kyomifeatures.red_crystal_castle.desc": "Red Crystal Castle",
+  "jukebox_song.kyomifeatures.red_crystal_castle": "Red Crystal Castle",
+
+  "item.kyomifeatures.silhouette": "Music Disc",
+  "item.kyomifeatures.silhouette.desc": "Silhouette",
+  "jukebox_song.kyomifeatures.silhouette": "Silhouette",
+
+  "item.kyomifeatures.soviet_hymn": "Music Disc",
+  "item.kyomifeatures.soviet_hymn.desc": "Soviet Hymn",
+  "jukebox_song.kyomifeatures.soviet_hymn": "Soviet Hymn",
+
+  "item.kyomifeatures.sparksof_madness": "Music Disc",
+  "item.kyomifeatures.sparksof_madness.desc": "Sparks of Madness",
+  "jukebox_song.kyomifeatures.sparksof_madness": "Sparks of Madness",
+
+  "item.kyomifeatures.spikeron": "Music Disc",
+  "item.kyomifeatures.spikeron.desc": "Spikeron",
+  "jukebox_song.kyomifeatures.spikeron": "Spikeron",
+
+  "item.kyomifeatures.staywithme": "Music Disc",
+  "item.kyomifeatures.staywithme.desc": "Stay With Me",
+  "jukebox_song.kyomifeatures.staywithme": "Stay With Me",
+
+  "item.kyomifeatures.twilight_voice": "Music Disc",
+  "item.kyomifeatures.twilight_voice.desc": "Twilight Voice",
+  "jukebox_song.kyomifeatures.twilight_voice": "Twilight Voice",
+
+  "item.kyomifeatures.vivaldi_winter": "Music Disc",
+  "item.kyomifeatures.vivaldi_winter.desc": "Vivaldi - Winter",
+  "jukebox_song.kyomifeatures.vivaldi_winter": "Vivaldi - Winter",
+
+  "item.kyomifeatures.wildfire": "Music Disc",
+  "item.kyomifeatures.wildfire.desc": "Wildfire",
+  "jukebox_song.kyomifeatures.wildfire": "Wildfire",
+
 
   "painting.kyomifeatures.aglaea.author": "Hoyverse",
   "painting.kyomifeatures.aglaea.title": "Aglaea",

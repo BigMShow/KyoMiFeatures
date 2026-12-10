@@ -1,0 +1,6 @@
+{
+  "comparator_output": 1,
+  "description": { "translate": "jukebox_song.kyomifeatures.dark_night_music_disc" },
+  "length_in_seconds": 200.0,
+  "sound_event": { "sound_id": "kyomifeatures:dark_night" }
+}

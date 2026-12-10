@@ -1,0 +1,6 @@
+{
+  "comparator_output": 1,
+  "description": { "translate": "jukebox_song.kyomifeatures.deathbed" },
+  "length_in_seconds": 233.0,
+  "sound_event": { "sound_id": "kyomifeatures:deathbed" }
+}

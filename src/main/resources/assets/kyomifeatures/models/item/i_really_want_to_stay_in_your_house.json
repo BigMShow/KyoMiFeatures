@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "kyomifeatures:item/i_really_wnat_stay_in_your_house"
+  }
+}

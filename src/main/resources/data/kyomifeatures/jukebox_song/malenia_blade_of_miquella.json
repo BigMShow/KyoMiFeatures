@@ -1,0 +1,6 @@
+{
+  "comparator_output": 1,
+  "description": { "translate": "jukebox_song.kyomifeatures.malenia_blade_of_miquella" },
+  "length_in_seconds": 224.0,
+  "sound_event": { "sound_id": "kyomifeatures:malenia_blade_of_miquella" }
+}

@@ -1,0 +1,6 @@
+{
+  "comparator_output": 1,
+  "description": { "translate": "jukebox_song.kyomifeatures.spikeron" },
+  "length_in_seconds": 131.0,
+  "sound_event": { "sound_id": "kyomifeatures:spikeron" }
+}

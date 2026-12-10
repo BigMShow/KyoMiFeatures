@@ -1,0 +1,6 @@
+{
+  "comparator_output": 1,
+  "description": { "translate": "jukebox_song.kyomifeatures.red_crystal_castle" },
+  "length_in_seconds": 191.0,
+  "sound_event": { "sound_id": "kyomifeatures:red_crystal_castle" }
+}

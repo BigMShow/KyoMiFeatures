@@ -1,0 +1,6 @@
+{
+  "comparator_output": 1,
+  "description": { "translate": "jukebox_song.kyomifeatures.night_drive" },
+  "length_in_seconds": 123.0,
+  "sound_event": { "sound_id": "kyomifeatures:night_drive" }
+}

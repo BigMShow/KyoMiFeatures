@@ -1,0 +1,6 @@
+{
+  "comparator_output": 1,
+  "description": { "translate": "jukebox_song.kyomifeatures.soviet_hymn" },
+  "length_in_seconds": 327.0,
+  "sound_event": { "sound_id": "kyomifeatures:soviet_hymn" }
+}

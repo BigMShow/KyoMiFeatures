@@ -1,0 +1,6 @@
+{
+  "comparator_output": 1,
+  "description": { "translate": "jukebox_song.kyomifeatures.insomnia" },
+  "length_in_seconds": 204.0,
+  "sound_event": { "sound_id": "kyomifeatures:insomnia" }
+}

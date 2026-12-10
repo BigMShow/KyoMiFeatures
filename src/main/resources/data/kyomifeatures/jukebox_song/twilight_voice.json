@@ -1,0 +1,6 @@
+{
+  "comparator_output": 1,
+  "description": { "translate": "jukebox_song.kyomifeatures.twilight_voice" },
+  "length_in_seconds": 109.0,
+  "sound_event": { "sound_id": "kyomifeatures:twilight_voice" }
+}
